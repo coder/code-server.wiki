@@ -66,6 +66,3 @@ enter `enter-chroot` to enter your container.
 Follow the instructions set in [the self-host install guide](index.md) to
 install code-server. After that is done, run `code-server` and verify it works
 by going to `localhost:8080`.
-
-> At this point in writing, `localhost` seems to work in this method. However,
-> the author is not sure if it applies still to newer Chromebooks.
