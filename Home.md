@@ -15,4 +15,4 @@ Check out our [Quick Start](cdr/code-server/wiki/Quick-Start) to get you up to s
 
 ## Deploying to a cloud provider
 
-Interested parties that want to deploy code-server to Google Cloud Platform or the like can refer to our [Deployment](cdr/code-server/Deployment) documentation
+Interested parties that want to deploy code-server to Google Cloud Platform or the like can refer to our [Deployment](cdr/code-server/wiki/Deployment) documentation
