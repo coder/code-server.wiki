@@ -11,8 +11,8 @@ code-server is a port of the hugely popular [Visual Studio Code](https://code.vi
 
 ## Getting Started
 
-Check out our [Quick Start](cdr/code-server/wiki/Quick-Start) to get you up to speed on installing code-server.
+Check out our [Quick Start](/cdr/code-server/wiki/Quick-Start) to get you up to speed on installing code-server.
 
 ## Deploying to a cloud provider
 
-Interested parties that want to deploy code-server to Google Cloud Platform or the like can refer to our [Deployment](cdr/code-server/wiki/Deployment) documentation.
+Interested parties that want to deploy code-server to Google Cloud Platform or the like can refer to our [Deployment](/cdr/code-server/wiki/Deployment) documentation.
