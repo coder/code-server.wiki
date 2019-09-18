@@ -1,4 +1,3 @@
-# Set up instance
 ## EC2 on AWS
 - Click **Launch Instance** from your [EC2 dashboard](https://console.aws.amazon.com/ec2/v2/home).
 - Select the Ubuntu Server 18.04 LTS (HVM), SSD Volume Type
